@@ -6,7 +6,7 @@
     "version": "1.0.0",
     "author": "Jairo Sierra",
     "type": "daemon",
-    "requires_dms": ">=1.0.0",
+    "requires_dms": ">=2.0.0",
     "capabilities": ["background-service", "appearance"],
     "component": "./OpenrgbThemeSync.qml",
     "icon": "palette",
