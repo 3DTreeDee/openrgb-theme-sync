@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "ColorUtils.js" as ColorUtils
 
 PluginSettings {
@@ -121,7 +122,7 @@ PluginSettings {
         }
     }
 
-    DankButton {
+    DButton {
         text: root.redetecting ? I18n.tr("Detecting…") : I18n.tr("Detect devices")
         onClicked: root.redetect()
     }
